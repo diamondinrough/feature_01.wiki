@@ -11,4 +11,5 @@ For example, for Python you can do a practice project by converting the PHP code
 Please refer to the link below for more detail of the practice project  
 https://github.com/Crazycheng/wechat  
 
-If you have experience with any of technologies mentioned and can contribute, please contact @赵玉成, @Michelle or @Jason  
+If you have experience with any of technologies mentioned and can contribute, please contact   
+@赵玉成, @Michelle or @Jason  
