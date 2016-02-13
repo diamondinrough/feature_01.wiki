@@ -1,5 +1,5 @@
 To-Do
-* Requirement document (CrazyCheng)
+* Requirement document (CrazyCheng/Michelle)
 * Local environment setup
 * Translate document for practice project
 * SAE provider in US (CrazyCheng)
