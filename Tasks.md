@@ -1,8 +1,9 @@
 To-Do
 * Requirement document (CrazyCheng/Michelle)
-* Local environment setup
+** Architecture update (Jason)
+* Local environment setup (Michelle)
 * Translate document for practice project
-* SAE provider in US (CrazyCheng)
+** SAE provider in US (CrazyCheng)
 * HTML to Django interface (CrazyCheng)
 * Front end backend interface definition (Michelle)
 * Database Schema (Michelle) 
