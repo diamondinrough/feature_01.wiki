@@ -1,4 +1,4 @@
-**This is a project for Advanced Group**  
+**This is a project for the Advanced Group of Professor Lu’s entrepreneurship course**  
 # What is this project trying to accomplish?
 Please refer to [Project Overview](https://github.com/diamondinrough/feature_01/wiki/Project-Overview) for more info
  
