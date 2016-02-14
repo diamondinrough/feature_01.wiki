@@ -5,7 +5,10 @@ The crown jewel of Rough is Diamond, a platform that allows potential employers 
 
 ## Architecture
 Architectural Graph  
-![User Management](https://drive.google.com/file/d/0B7M-ijXdK_21QmxxY2J4Vmdzb0E/view?usp=sharing)
+User Management  
+https://drive.google.com/file/d/0B7M-ijXdK_21QmxxY2J4Vmdzb0E/view?usp=sharing  
+Bidding System  
+https://drive.google.com/file/d/0B7M-ijXdK_21U2JpbjVpaEtVbUU/view?usp=sharing  
 
 # Stage 1
 ## Features
