@@ -1,4 +1,5 @@
-**This is a project for the Advanced Group of Professor Lu’s entrepreneurship course**  
+**This is a project for the Advanced Group of [Professor Lu’s entrepreneurship course](http://ujelly.cn/forum.php)** 
+
 # What is this project trying to accomplish?
 Please refer to [Project Overview](https://github.com/diamondinrough/feature_01/wiki/Project-Overview) for more info
  
