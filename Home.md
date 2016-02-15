@@ -7,6 +7,18 @@
 [Open Tasks](https://github.com/diamondinrough/feature_01/wiki/Open-Tasks)  
 [CentOS Server Setup](https://github.com/diamondinrough/feature_01/wiki/CentOS-VM-Setup)  
 
+# Upcoming Event:
+**Project kickoff meeting**  
+Date: Friday, February 19th, 2016.  
+Time: 6PM Pacific time (9PM Eastern time, 9AM Beijing time)  
+Duration: 1~2 hours  
+Media: Webex  
+Agenda:     
+* Meet the team, introduce yourself.   
+* Project requirement review.   
+* Introduction to Agile process.   
+* Our first Agile sprint planning section.  
+
 # Can I participate?
 Please review the technologies for stage 1 in [Project Overview](https://github.com/diamondinrough/feature_01/wiki/Project-Overview). 
 If you have experience with any of the technologies mentioned and can contribute, please contact   
