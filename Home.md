@@ -7,7 +7,7 @@
 [Open Tasks](https://github.com/diamondinrough/feature_01/wiki/Open-Tasks)  
 [CentOS Server Setup](https://github.com/diamondinrough/feature_01/wiki/CentOS-VM-Setup)  
 
-# How can I participate?
+# Can I participate?
 Please review the technologies for stage 1 in [Project Overview](https://github.com/diamondinrough/feature_01/wiki/Project-Overview). 
 If you have experience with any of the technologies mentioned and can contribute, please contact   
 @赵玉成, @Michelle or @Jason  
