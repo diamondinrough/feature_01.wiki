@@ -1,4 +1,3 @@
-# To-Do
 * Requirement document (CrazyCheng/Michelle)   
 Architecture update (Jason)
 * Local Linux environment setup (Michelle)
