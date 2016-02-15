@@ -8,9 +8,9 @@
 [CentOS Server Setup](https://github.com/diamondinrough/feature_01/wiki/CentOS-VM-Setup)  
 
 # How can I participate?
-Please review the technologies for stage 1 in Project Overview. 
-
-For example, if you would like to participate backend development which uses Python mainly, you can do a practice project by converting the PHP code that integrates with WeChat to python.  
-
-If you have experience with any of technologies mentioned and can contribute, please contact   
+Please review the technologies for stage 1 in [Project Overview](https://github.com/diamondinrough/feature_01/wiki/Project-Overview). 
+If you have experience with any of the technologies mentioned and can contribute, please contact   
 @赵玉成, @Michelle or @Jason  
+
+For example, if you would like to participate backend development which uses Python mainly, you can test yourself out with a fun little project that converts PHP code to Python: [Practice Project with Python](https://github.com/diamondinrough/feature_01/wiki/Practice-Project-with-Python)  
+
