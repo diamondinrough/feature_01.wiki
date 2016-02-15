@@ -1,13 +1,15 @@
 Before you dive into the Diamond in Rough, this a nice little project that you can practice on. It illustrates the interface between Wechat and the to-be-developed Web Site
 
-The below instructions are based upon the Chinese version from YuCheng.
+The below instructions are based upon the Chinese version from YuCheng:  
+https://github.com/Crazycheng/wechat  
 
 # Setup Web Server
 1. Create a Wechat account if you haven't done so
 1. Spin up a Web server that is allow public access
+1. Take a note of the hostname of your Website 
 1. Created a PHP Web page on this Web server that you will later on used to receive Wechat info
 1. You can use the source code from https://github.com/Crazycheng/wechat/tree/master/user_info
-1. Take a note of this URL, you will need it later on  
+ 
 
 # Configure Wechat public platform
 1. Register a testing account for Webchat public platform
@@ -18,11 +20,13 @@ The below instructions are based upon the Chinese version from YuCheng.
 1. Scan the QRCode with your Wechat
 1. After you login, click modify as circled below
 ![setting](http://i4.tietuku.com/d15da7b7649c9aa9.png)
-1. Input the URL for the Web page you created earlier
+1. Input the hostname where the PHP code resides in
 ![URL](http://i4.tietuku.com/851c6208ac17a441.png)
+
+# Modify PHP code on your Web server accordingly
 1. Modify the value for appID and appsecret accordingly in lib.php
 ![lib.php](http://i4.tietuku.com/3127ebdbe2b3e690.png)
-1. The values for the two fields should be available upon login
+1. The values for the two fields should be available upon login to Wechat's public platform
 ![app id and secret](http://i4.tietuku.com/1d31d46f5af72ccd.png)
 
 # Test
@@ -37,5 +41,3 @@ Share your success story!
 
 Report any mistakes of the above steps, or suggest improvements to @Michelle
 
-Please refer to the link below for the Chinese instructions of the practice project  
-https://github.com/Crazycheng/wechat  
