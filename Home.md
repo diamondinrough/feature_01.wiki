@@ -4,7 +4,7 @@
 [Project Overview](https://github.com/diamondinrough/feature_01/wiki/Project-Overview)  
 [Development Process](https://github.com/diamondinrough/feature_01/wiki/Process)  
 [The Team](https://github.com/diamondinrough/feature_01/wiki/Team)  
-[Open Tasks](https://github.com/diamondinrough/feature_01/wiki/Tasks)  
+[Open Tasks](https://github.com/diamondinrough/feature_01/wiki/Open-Tasks)  
 [CentOS Server Setup](https://github.com/diamondinrough/feature_01/wiki/CentOS-VM-Setup)  
 
 # How can I participate?
