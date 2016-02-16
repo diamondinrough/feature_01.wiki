@@ -5,4 +5,6 @@ Fan: Developer
 Liang: Developer  
 Kevin: Developer  
 David: Developer  
-Bryan: Developer      
+Bryan: Developer
+Addison: Developer
+Priscilla: Developer  
