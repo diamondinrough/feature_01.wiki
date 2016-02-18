@@ -32,8 +32,10 @@ https://github.com/Crazycheng/wechat
 ![URL](http://i4.tietuku.com/851c6208ac17a441.png)
 
 # Modify PHP code
-1. You can use the source code from https://github.com/Crazycheng/wechat/tree/master/user_info
-1. Modify the value for appID and appsecret accordingly in lib.php
+1. Two files: user_info.php and lib.php  
+* For Chinese labels, you can use the source code from https://github.com/Crazycheng/wechat/tree/master/user_info  
+* For English labels, you can get them from https://github.com/diamondinrough/practices/tree/master/wechatphp   
+1. Unless you want to change the page layout, you only have to modify lib.php by replacing the value for appID and appsecret accordingly  
 ![lib.php](http://i4.tietuku.com/3127ebdbe2b3e690.png)
 1. The values for the two fields should be available upon login to Wechat's public platform
 ![app id and secret](http://i4.tietuku.com/1d31d46f5af72ccd.png)
