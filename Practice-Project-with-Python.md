@@ -39,7 +39,7 @@ https://github.com/Crazycheng/wechat
 ![app id and secret](http://i4.tietuku.com/1d31d46f5af72ccd.png)
 
 # Upload PHP codes to your Web server
-Two files: user_info.php and lib.php
+Two files: user_info.php and lib.php  
 With AZURE, You can do this with any FTP client with the FTP account you created earlier, place the two php files under site/wwwroot
 
 # Test
