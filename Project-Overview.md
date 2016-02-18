@@ -5,21 +5,28 @@ The crown jewel of Rough is Diamond, a platform that allows potential employers 
 
 ## Architecture
 Architectural Graph  
-User Management  
-https://drive.google.com/file/d/0B7M-ijXdK_21QmxxY2J4Vmdzb0E/view?usp=sharing  
-Bidding System  
-https://drive.google.com/file/d/0B7M-ijXdK_21U2JpbjVpaEtVbUU/view?usp=sharing  
+### User Management   
+![User Management](https://cloud.githubusercontent.com/assets/11450439/13134812/52c53c3e-d5bf-11e5-9a80-dc435541eefc.png)
+ 
+### Bidding System  
+![Bidding System](https://cloud.githubusercontent.com/assets/11450439/13134815/581b1db6-d5bf-11e5-9c63-b3b0009236a4.png)
+ 
 
 # Stage 1
 ## Features
 
-Refer to the below link for product mockup for stage 1  
+### Product mockup in Chinese  
 https://modao.cc/app/b2ed44011995778652c4f5684a8587c127069494
 
-The mockup provides the following information:
+**The mockup provides the following information**
 * Visual Design
 * Navigation
 * Fields
+
+### A simple flowchart in English  
+![English Flowchart](https://cloud.githubusercontent.com/assets/11450439/13134817/5c1ac2b8-d5bf-11e5-8977-0c4d0f233b47.png)
+
+
 
 ### User Management  
 * New User fills out registration form  
