@@ -7,9 +7,12 @@ https://github.com/Crazycheng/wechat
 1. Spin up a Web server that is allow public access
 1. One of quick option is to do that thru cloud offering, for example, Microsoft's AZURE. Microsoft offer free trial of their AZURE service. The below steps are for AZURE setup  
 1. Access account.windowsazure.com and sign up for free trial  
-1. Login to dashboard, select "New"  
-1. Search "PHP Empty Web App" then follow the wizard to create one  
-1. After you created the Web App, go to Settings>Deployment Credentials to setup a FTP account  
+1. Login to dashboard, select "New"   
+![AZURE NEW](https://cloud.githubusercontent.com/assets/11450439/13134018/99c1edc0-d5b6-11e5-952d-da64ba2af4a7.png) 
+1. Search "PHP Empty Web App" then follow the wizard to create one   
+![AZURE NEW PHP](https://cloud.githubusercontent.com/assets/11450439/13134021/a284153c-d5b6-11e5-8fd9-c411e109da82.png)
+1. After you created the Web App, go to Settings>Deployment Credentials to setup a FTP account 
+![AZURE WEBAPP SETTINGS](https://cloud.githubusercontent.com/assets/11450439/13134022/a8156956-d5b6-11e5-9969-7d91cb531d54.png) 
 1. Click "Get Published Profile" to download the info for FTP. The downloaded file is in XML file
 1. Refer to http://blogs.msdn.com/b/kaushal/archive/2014/08/02/microsoft-azure-web-site-connect-to-your-site-via-ftp-and-upload-download-files.aspx if you have hardtime figuring out which part should be used for FTP
 1. Make a note of the hostname of your Website 
