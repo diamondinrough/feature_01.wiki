@@ -4,7 +4,7 @@
 [Project Overview](https://github.com/diamondinrough/feature_01/wiki/Project-Overview)  
 [Development Process](https://github.com/diamondinrough/feature_01/wiki/Process)  
 [The Team](https://github.com/diamondinrough/feature_01/wiki/Team)  
-[Open Tasks](https://github.com/diamondinrough/feature_01/wiki/Open-Tasks)  
+[Meeting Summary](https://github.com/diamondinrough/feature_01/wiki/Meeting-Summary)  
 [CentOS Server Setup](https://github.com/diamondinrough/feature_01/wiki/CentOS-VM-Setup)  
 
 # Upcoming Event
