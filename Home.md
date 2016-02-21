@@ -26,3 +26,4 @@ If you have experience with any of the technologies mentioned and can contribute
 
 For example, if you would like to participate backend development which uses Python mainly, you can test yourself out with a fun little project that converts PHP code to Python: [Practice Project with Python](https://github.com/diamondinrough/feature_01/wiki/Practice-Project-with-Python)  
 
+Chinese edition [click here](https://github.com/Crazycheng/wechat/wiki/%E4%B8%BB%E9%A1%B5)
