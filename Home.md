@@ -4,8 +4,12 @@
 [Project Overview](https://github.com/diamondinrough/feature_01/wiki/Project-Overview)  
 [Development Process](https://github.com/diamondinrough/feature_01/wiki/Process)  
 [The Team](https://github.com/diamondinrough/feature_01/wiki/Team)  
-[Meeting Summary](https://github.com/diamondinrough/feature_01/wiki/Meeting-Summary)  
+[Meeting Summary](https://github.com/diamondinrough/feature_01/wiki/Meeting-Summary)
+
+**Development Environment Setup**   
+[Windows Setup](https://github.com/diamondinrough/feature_01/wiki/Windows-Setup)  
 [CentOS Server Setup](https://github.com/diamondinrough/feature_01/wiki/CentOS-VM-Setup)  
+ 
 
 # Upcoming Event
 **Weekly meeting**  
