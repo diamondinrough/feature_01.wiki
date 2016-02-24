@@ -14,8 +14,6 @@ Time: 6PM Pacific time (9PM Eastern time, Saturday, February 27th, 2016, 10AM Be
 Duration: 1~2 hours  
 Media: Webex  
 Agenda:     
-* GitHub training  
-To Attend the training, please create a GitHub account at github.com
 * Introduction to Agile process   
 * Our first Agile sprint planning section  
 
