@@ -1,10 +1,22 @@
-Michelle: PM   
-Jason: PM     
-CrazyCheng: Technical Lead, GUI developer  
-Fan: Developer  
-Liang: Developer  
-Kevin: Developer  
-David: Developer  
-Bryan: Developer  
-Addison: Developer  
-Priscilla: Developer    
+# Project Manager
+Jason  
+Michelle L.  
+
+# Technical Lead
+CrazyCheng (GUI developer)  
+
+# Developers
+Addison (Graphic Designer)  
+Bryan      
+Cindy  
+David   
+Fan  
+Jessica  
+Kevin    
+Liang  
+Hetian  
+Michelle  
+Priscilla  
+
+# QA
+Jeremy
