@@ -17,7 +17,8 @@ Date: Friday, February 26th, 2016.
 Time: 6PM Pacific time (9PM Eastern time, Saturday, February 27th, 2016, 10AM Beijing time)  
 Duration: 1~2 hours  
 Media: Webex  
-Agenda:     
+Agenda:    
+* Assignment status update  
 * Introduction to Agile process   
 * Our first Agile sprint planning section  
 
