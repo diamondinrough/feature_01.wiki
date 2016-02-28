@@ -53,6 +53,33 @@ https://modao.cc/app/b2ed44011995778652c4f5684a8587c127069494
 * Django/Python
 * MySQL
 
+### Schema
+Information to be considered  
+**User**  
+Name  
+Gender  
+City  
+Team (one person can belong to multiple teams)  
+Position  
+Goal/Dream  
+Occupation  
+School (one person can attend to multiple schools)  
+Major (one person can have more than one major)    
+Time in school  
+Company  
+Job title  
+Time with the job  
+User creation time  
+Flag of whether he/she is in the execution team member  
+
+**Task**  
+Task name    
+Task leader    
+Task description  
+Task members  
+Task team category   
+Task creation time  
+
 # Stage 2
 Project bidding system
 Detail TBD
