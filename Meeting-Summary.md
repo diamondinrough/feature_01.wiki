@@ -4,6 +4,7 @@ Member self introduction
 **Status update**    
 Django Installation  
 Django Tutorials  
+
 Brief Introduction on Agile  
 2 Month Sprint Cycle  
 
