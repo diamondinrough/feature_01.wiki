@@ -7,9 +7,10 @@ CrazyCheng (GUI developer)
 
 # Developers
 Addison (Graphic Designer)  
-Bryan 
-Chris       
-David   
+Alex  
+Bryan   
+Chris   
+Cindy        
 Fan  
 Hetian  
 Jessica  
@@ -17,8 +18,8 @@ Kevin
 Liang  
 Michelle  
 Priscilla  
+Steven
 
 # QA
-Alice  
-Cindy  
+Alice    
 Jeremy  
