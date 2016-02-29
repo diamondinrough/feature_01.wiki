@@ -7,12 +7,12 @@ CrazyCheng (GUI developer)
 
 # Developers
 Addison (Graphic Designer)  
-Alex  
+Alex 
+Aaron 
 Bryan   
 Chris   
 Cindy        
-Fan  
-Hetian  
+Fan    
 Jessica  
 Kevin    
 Liang  
