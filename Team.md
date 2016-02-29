@@ -7,7 +7,7 @@ CrazyCheng (GUI developer)
 
 # Developers
 Addison (Graphic Designer)  
-Alex 
+Alex   
 Aaron   
 Bryan   
 Chris   
