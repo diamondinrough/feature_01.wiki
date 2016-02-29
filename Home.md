@@ -24,8 +24,12 @@ If you have experience with any of the technologies mentioned and can contribute
 @赵玉成, @Michelle or @Jason  
 
 ## Practice Projects
-For example, if you would like to participate backend development which uses Python mainly, you can test yourself out with a fun little project that converts PHP code to Python: [Practice Project with Python](https://github.com/diamondinrough/feature_01/wiki/Practice-Project-with-Python)  
+If you would like to participate and want to test yourself out, we have some practice projects.  
 
+**Backend**  
+The practice project is to convert PHP code to Python: [Practice Project with Python](https://github.com/diamondinrough/feature_01/wiki/Practice-Project-with-Python)  
 Chinese edition [click here](https://github.com/Crazycheng/wechat/wiki/%E4%B8%BB%E9%A1%B5)
 
-Here is the [Practice Project for GUI](https://github.com/diamondinrough/feature_01/wiki/Practice-Project-for-GUI)
+**GUI**  
+Here is the [Practice Project for GUI](https://github.com/diamondinrough/feature_01/wiki/Practice-Project-for-GUI)  
+Chinese Edition[click here](https://github.com/Crazycheng/wechat/wiki/%E5%89%8D%E7%AB%AF%E4%BD%9C%E4%B8%9A%E4%BB%8B%E7%BB%8D)
