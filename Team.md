@@ -8,14 +8,14 @@ CrazyCheng (GUI developer)
 # Developers
 Addison (Graphic Designer)  
 Alex 
-Aaron 
+Aaron   
 Bryan   
 Chris   
 Cindy        
-Fan    
+Fan   
+Jack (Liang)      
 Jessica  
 Kevin    
-Liang  
 Michelle  
 Priscilla  
 Steven
