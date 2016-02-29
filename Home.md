@@ -10,15 +10,13 @@
 [Windows Setup](https://github.com/diamondinrough/feature_01/wiki/Windows-Setup)  
 [CentOS Server Setup](https://github.com/diamondinrough/feature_01/wiki/CentOS-VM-Setup)  
  
-
-# Upcoming Event
 **Weekly meeting**  
-Date: Friday, March 4th, 2016.  
-Time: 6PM Pacific time (9PM Eastern time, Saturday, March 5th, 2016, 10AM Beijing time)  
+We have weekly meeting every Friday. The main purpose is for status update.  
+Time: 6PM Pacific time, 9PM Eastern time, 10AM (Saturday) Beijing time  
 Duration: 1~2 hours  
 Media: Webex  
-Agenda:    
-* status update  
+The Webex link will be released to Profession Lu's Engineering chat group 30 minutes prior to the meeting  
+
 
 # Can I participate?
 Please review the technologies for stage 1 in [Project Overview](https://github.com/diamondinrough/feature_01/wiki/Project-Overview). 
