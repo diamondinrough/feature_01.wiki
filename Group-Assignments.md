@@ -24,3 +24,7 @@ These practice projects are actually part of the project.
 Depending on your interest, you may do one of the two, or both!  
 [GUI Practice Project](https://github.com/diamondinrough/feature_01/wiki/Practice-Project-for-GUI)  
 [Backend Practice Project](https://github.com/diamondinrough/feature_01/wiki/Practice-Project-with-Python)  
+Present your implementation during group meeting  
+
+1. **Work on project assignment**  
+When you are ready, you will be assigned with individual project assignment.  
