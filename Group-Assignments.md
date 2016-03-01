@@ -1,4 +1,4 @@
-1. **Change your nick name on DIR Wechat group**  
+1. **Change your Alias DIR Wechat group**  
 Please change your nick name to the following format: Name-role-grade.   
 The role means the area that you are interested in: GUI, Backend, QA.   
 When you develop your skills more, there might be new roles later on, like PM, Architect, DBA, etc . We will stick with these three for now.  
