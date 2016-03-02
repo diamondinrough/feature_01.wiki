@@ -39,6 +39,7 @@ https://github.com/Crazycheng/wechat
 ![lib.php](http://i4.tietuku.com/3127ebdbe2b3e690.png)
 1. The values for the two fields should be available upon login to Wechat's public platform
 ![app id and secret](http://i4.tietuku.com/1d31d46f5af72ccd.png)
+1. For more information on how to retrieve user information from Wechat, please visit https://mp.weixin.qq.com/advanced/wiki?t=home/index&id=mp1421140839&token=&lang=zh_CN     
 
 # Upload PHP codes to your Web server
 Two files: user_info.php and lib.php  
