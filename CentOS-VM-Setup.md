@@ -34,7 +34,8 @@ tar -xzf '4.2.8.tar.gz'
 cd ./mod_wsgi-4.2.8  
 ./configure --with-python=/usr/local/bin/python3.3  
 make  
-make install  
+make install 
+ldconfig 
 
 1. install virtualenv  
 yum install python-pip  
