@@ -40,6 +40,10 @@ ldconfig
 1. install virtualenv  
 yum install python-pip  
 pip install virtualenv  
+**If you run into the below problem when trying to install virtualenv
+Retrying (Retry(total=4, connect=None, read=None, redirect=None)) after connection broken by 'ProtocolError('Connection aborted.', gaierror(-2, 'Name or service not known'))': /simple/virtualenv/  
+Please try adding a new name server to /etc/resolv.conf, for example Google's  
+nameserver 8.8.8.8  
 
 1. create virtualenv  
 * With the python version you like, for example python2.7  
