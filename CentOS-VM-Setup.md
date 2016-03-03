@@ -37,7 +37,7 @@ make
 make install  
 
 1. install virtualenv  
-install python-pip  
+yum install python-pip  
 pip install virtualenv  
 
 1. create virtualenv  
