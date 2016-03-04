@@ -11,9 +11,9 @@
 [Windows Setup](https://github.com/diamondinrough/feature_01/wiki/Windows-Setup)  
 [CentOS Server Setup](https://github.com/diamondinrough/feature_01/wiki/CentOS-VM-Setup)  
 
-**Design/Implementation Detail**
-[Database Schema](https://github.com/diamondinrough/feature_01/wiki/Schema)
-[Test Environment](https://github.com/diamondinrough/feature_01/wiki/Test-Environment)
+**Design/Implementation Detail**  
+[Database Schema](https://github.com/diamondinrough/feature_01/wiki/Schema)  
+[Test Environment](https://github.com/diamondinrough/feature_01/wiki/Test-Environment)  
  
 **Weekly meeting**  
 We have weekly meeting every Friday. The main purpose is for status update.  
