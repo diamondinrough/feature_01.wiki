@@ -103,10 +103,14 @@ grep 'temporary password' /var/log/mysqld.log
 
 1. use mysql client to change root password  
 mysql -uroot -p  
-ALTER USER 'root'@'localhost' IDENTIFIED BY 'MyNewPass4!';  
+ALTER USER 'root'@'localhost' IDENTIFIED BY 'MyNewPass4!'; 
+
+1. use mysql client to create the database for your app  
+create database <database name>;  
 
 1. start virtualdev  
-pip install MySQL-python  
+pip install MySQL-python   
+** mysql-python does not support Python 3. For python 3 do: pip install mysqlclient   
 
 1. change Django project setting  
 DATABASES = {  
