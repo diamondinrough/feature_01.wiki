@@ -1,6 +1,9 @@
+# Product Manager
+陈丹妮  
+
 # Project Manager
 Jason  
-Michelle L.  
+Michelle  
 
 # Technical Lead
 CrazyCheng (GUI developer)  
@@ -18,7 +21,8 @@ Jessica
 Kevin    
 Michelle  
 Priscilla  
-Steven
+Steven  
+Warren
 
 # QA
 Alice    
