@@ -1,3 +1,16 @@
+# 3/4/2016, Weekly meeting
+**Status Update**  
+Ali Cloud setup  
+Schema Design  
+Team member progress update on team assignments  
+
+**To-Do**  
+Ready assignments for members that are ready  
+Jessica will be working on one of the assignments  
+YuCheng will be working with Michelle for the landing page  
+Bryan will be working on Wechat integration  
+
+
 # 2/26/2016, Weekly meeting
 Member self introduction   
 
@@ -27,5 +40,4 @@ Remaining tasks:
 * Front end backend interface definition (Michelle)
 * Database Schema (Michelle) 
 * Github training (Jason)
-
 
