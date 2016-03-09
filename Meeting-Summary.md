@@ -1,3 +1,18 @@
+# 3/8/2016, Task assignment meeting
+During 3/11 weekly meeting, Jessica will demo GUI practice project, Bryan will demo Python practice project. 
+ 
+Went through all issues created so far. For each GUI issue, there will be a companion backend support issue.  
+
+Discussed module communication flow.  
+
+Assigned the following issues:
+* Bryan will implement Wechat interface, it will save user information to database, then land on "Landing" Page  
+* Jessica will implement "Landing" page, which has a clickable link for "All Teams" that leads to "All Teams" page  
+* Warren will implement "All Teams" page, which will invoke "Controller" to retrieve teams information  
+* Michelle will implement "Controller" to support "All Teams" data request, which retrieves teams information from MySQL database  
+
+Scheduled to present above implementation during 3/18 meeting  
+
 # 3/4/2016, Weekly meeting
 **Status Update**  
 Ali Cloud setup  
