@@ -1,5 +1,5 @@
 # DIR Schema
-![Database Schema](https://cloud.githubusercontent.com/assets/11450439/13519393/5959926a-e18c-11e5-8c7a-1f381b7fc573.png)
+![Database Schema](https://cloud.githubusercontent.com/assets/11450439/13623646/fd16d290-e55c-11e5-8f6d-a9f2c0621ae1.png)
 
 # Relationships between Tables   
 
