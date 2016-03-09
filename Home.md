@@ -13,6 +13,7 @@
 
 **Design/Implementation Detail**  
 [Database Schema](https://github.com/diamondinrough/feature_01/wiki/Schema)  
+[Implementation Plan](https://github.com/diamondinrough/feature_01/wiki/Implementation-Planning)  
 [Test Environment](https://github.com/diamondinrough/feature_01/wiki/Test-Environment)  
  
 **Weekly meeting**  
