@@ -1,4 +1,4 @@
-# 3/8/2016, Task assignment meeting
+# 3/7/2016, Task assignment meeting
 During 3/11 weekly meeting, Jessica will demo GUI practice project, Bryan will demo Python practice project. 
  
 Went through all issues created so far. For each GUI issue, there will be a companion backend support issue.  
