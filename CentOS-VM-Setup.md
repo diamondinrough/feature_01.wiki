@@ -14,16 +14,19 @@ yum groupinstall development
 yum install zlib2-devel openssl-devel sqlite-devel bzip2-devel python-devel openssl-devel openssl-perl libjpeg-turbo libjpeg-turbo-devel zlib-devel giflib ncurses-devel gdbm-devel xz-devel tkinter readline-devel tk tk-devel kernel-headers glibc libpng gcc-c++  
 
 1. Get the python version you would like to install that supports Django version  
-For example, 3.3.5  
-wget 'http://www.python.org/ftp/python/3.3.5/Python-3.3.5.tgz'  
-tar -xzf 'Python-3.3.5.tgz'  
-cd ./Python-3.3.5  
-CXX=g++ ./configure --enable-shared --quiet  
+For example, 3.5.1, which is compatible with Django 1.9 at the moment    
+wget 'https://www.python.org/ftp/python/3.5.1/Python-3.5.1.tgz'  
+tar -xzf 'Python-3.5.1.tgz'  
+cd ./Python-3.5.1  
+CXX=g++ ./configure --enable-shared --quiet    
+Specify --prefix if you want to install all python files to a specific directory:   
+CXX=g++ ./configure --enable-shared --quiet --prefix /opt/python    
 make  
 make altinstall  
-ln -s /usr/local/bin/python3.3 /usr/bin/python3.3  
-echo "/usr/local/lib/python3.3" > /etc/ld.so.conf.d/python33.conf  
-echo "/usr/local/lib" >> /etc/ld.so.conf.d/python33.conf  
+ln -s /usr/local/bin/python3.5 /usr/bin/python3.5  
+echo "/usr/local/lib/python3.5" > /etc/ld.so.conf.d/python35.conf  
+echo "/usr/local/lib" >> /etc/ld.so.conf.d/python35.conf  
+ldconfig
 
 1. (Optional) download apache  
 yum install httpd mod_ssl httpd-devel  
