@@ -10,6 +10,7 @@
 **Development Environment Setup**   
 [Windows Setup](https://github.com/diamondinrough/feature_01/wiki/Windows-Setup)  
 [CentOS Server Setup](https://github.com/diamondinrough/feature_01/wiki/CentOS-VM-Setup)  
+[GitHub Tools](https://github.com/diamondinrough/feature_01/wiki/CentOS-VM-Setup) 
 
 **Coding Educational Materials for Project**   
 [Coding Reference materials ](https://github.com/diamondinrough/feature_01/wiki/Coding-Reference-Doc-for-DIR-Project)  
