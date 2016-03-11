@@ -11,6 +11,9 @@
 [Windows Setup](https://github.com/diamondinrough/feature_01/wiki/Windows-Setup)  
 [CentOS Server Setup](https://github.com/diamondinrough/feature_01/wiki/CentOS-VM-Setup)  
 
+**Coding Educational Materials for Project**   
+[Coding Reference materials ](https://github.com/diamondinrough/feature_01/wiki/Coding-Reference-Doc-for-DIR-Project)  
+
 **Design/Implementation Detail**  
 [Database Schema](https://github.com/diamondinrough/feature_01/wiki/Schema)  
 [Implementation Plan](https://github.com/diamondinrough/feature_01/wiki/Implementation-Planning)  
