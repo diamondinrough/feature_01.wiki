@@ -138,7 +138,11 @@ python manage.py runserver 0.0.0.0:8000
 
 # install additional packages  
 ## install pycurl  
-yum install libcurl-devel
-pip install pycurl
+yum install libcurl-devel  
+pip install pycurl  
+
 ## install mysqlclient  
-This is an alternative solution if you are using python3, with which the mysql-python is incompatible
+This is an alternative solution if you are using python3, with which the mysql-python is incompatible  
+If you did not install mysql server, run the followings  
+yum install mysql-devel  
+pip install mysqlclient  
