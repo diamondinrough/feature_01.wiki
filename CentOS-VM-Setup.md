@@ -135,3 +135,10 @@ python manage.py createsuperuser
 
 1. start up the server  
 python manage.py runserver 0.0.0.0:8000  
+
+# install additional packages  
+## install pycurl  
+yum install libcurl-devel
+pip install pycurl
+## install mysqlclient  
+This is an alternative solution if you are using python3, with which the mysql-python is incompatible
