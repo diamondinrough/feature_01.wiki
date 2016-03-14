@@ -27,6 +27,7 @@ For example, 3.5.1, which is compatible with Django 1.9 at the moment
 wget 'https://www.python.org/ftp/python/3.5.1/Python-3.5.1.tgz'  
 tar -xzf 'Python-3.5.1.tgz'  
 cd ./Python-3.5.1  
+**Option 1: If you want to use default alternate installation location**  
 CXX=g++ ./configure --enable-shared --quiet    
 make  
 make altinstall  
@@ -34,7 +35,7 @@ ln -s /usr/local/bin/python3.5 /usr/bin/python3.5
 echo "/usr/local/lib/python3.5" > /etc/ld.so.conf.d/python35.conf  
 echo "/usr/local/lib" >> /etc/ld.so.conf.d/python35.conf  
 ldconfig  
-**If you want to change default installation location**  
+**Option 2: If you want to change default installation location**  
 Specify --prefix if you want to install all python files to a specific directory:   
 CXX=g++ ./configure --enable-shared --quiet --prefix /opt/python    
 make  
