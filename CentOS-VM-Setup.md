@@ -28,13 +28,20 @@ wget 'https://www.python.org/ftp/python/3.5.1/Python-3.5.1.tgz'
 tar -xzf 'Python-3.5.1.tgz'  
 cd ./Python-3.5.1  
 CXX=g++ ./configure --enable-shared --quiet    
-Specify --prefix if you want to install all python files to a specific directory:   
-CXX=g++ ./configure --enable-shared --quiet --prefix /opt/python    
 make  
 make altinstall  
 ln -s /usr/local/bin/python3.5 /usr/bin/python3.5  
 echo "/usr/local/lib/python3.5" > /etc/ld.so.conf.d/python35.conf  
 echo "/usr/local/lib" >> /etc/ld.so.conf.d/python35.conf  
+ldconfig  
+**If you want to change default installation location**  
+Specify --prefix if you want to install all python files to a specific directory:   
+CXX=g++ ./configure --enable-shared --quiet --prefix /opt/python    
+make  
+make altinstall  
+ln -s //opt/python/bin/python3.5 /usr/bin/python3.5  
+echo "/opt/python/lib/python3.5" > /etc/ld.so.conf.d/python35.conf  
+echo "/opt/python/lib" >> /etc/ld.so.conf.d/python35.conf  
 ldconfig
 
 1. (Optional) download apache  
@@ -104,7 +111,7 @@ yum localinstall  mysql57-community-release-el6-7.noarch.rpm
 1. install mysql community server  
 yum install mysql-community-server  
 
-1. install mysql-devel so that you can download and compile mysql-python in virtualdev environment 
+1. install mysql-devel so that you can download and compile mysql-python in virtualdev environment   
 yum install mysql-devel  
 
 1. start mysql server with default config  
