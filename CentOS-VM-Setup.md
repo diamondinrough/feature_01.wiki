@@ -1,6 +1,15 @@
 # VM setup
 1. Download a VM client if you don't have one  
 For example, VirtualBox
+Download Virtualbox from https://www.virtualbox.org/wiki/Downloads  
+
+1. Download and Install a CentOS VM  
+Download CentOS iso image file http://lug.mtu.edu/centos/6.7/isos/x86_64/CentOS-6.7-x86_64-LiveDVD.iso  
+Follow instruction to create a Virtual Machine for CentOS   https://wiki.centos.org/HowTos/Virtualization/VirtualBox/CentOSguest  
+Choose "Install to Hardisk" then follow instruction  
+Shutdown the VM  
+Access Settings>Storage, then remove iso DVD configuration  
+Start up the VM  
 
 1. Start up CentOS VM  
 Access Console
