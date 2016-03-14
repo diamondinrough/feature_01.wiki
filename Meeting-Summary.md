@@ -1,3 +1,11 @@
+# 3/11/2015, Weekly meeting
+* Bryan demoed Wechat integration written in Python    
+* Jessica demoed landing page 
+* Reviewed database schema. The 3/18 milestone will involves two tables: Personnel and Teams  
+* Reviewed Django module communication flow  
+* The 4 developers will coordinate delivery time frame offline. The goal is to have major code checked in by Sunday  
+* Discussed GitHub usage: GitHub desktop, kdiff      
+
 # 3/7/2016, Task assignment meeting
 During 3/11 weekly meeting, Jessica will demo GUI practice project, Bryan will demo Python practice project. 
  
