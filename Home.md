@@ -22,7 +22,7 @@
  
 **Weekly meeting**  
 We have weekly meeting every Friday. The main purpose is for status update.  
-Time: 6PM Pacific time, 9PM Eastern time, 10AM (Saturday) Beijing time  
+Time: 6PM Pacific time, 9PM Eastern time, 9AM (Saturday) Beijing time  
 Duration: 1~2 hours  
 Media: Webex  
 The Webex link will be released to Profession Lu's Engineering chat group 30 minutes prior to the meeting  
