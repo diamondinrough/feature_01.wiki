@@ -4,15 +4,40 @@ For example, VirtualBox
 Download Virtualbox from https://www.virtualbox.org/wiki/Downloads  
 
 1. Download and Install a CentOS VM  
+**Option 1: CentOS Desktop**  
+CentOS desktop provides a graphic user interface
 Download CentOS iso image file http://lug.mtu.edu/centos/6.7/isos/x86_64/CentOS-6.7-x86_64-LiveDVD.iso  
 Follow instruction to create a Virtual Machine for CentOS   https://wiki.centos.org/HowTos/Virtualization/VirtualBox/CentOSguest  
+Configure the VM  
+Type: Linux  
+Choose: "Rehat 64-bit" or "Other 64-bit"  
+You can leave other configurations as default, except Hard Disk size, default 8GB is not enough. You should configure to have 20GB or more.  
+Start up the VM
 Choose "Install to Hardisk" then follow instruction  
 Shutdown the VM  
 Access Settings>Storage, then remove iso DVD configuration  
 Start up the VM  
-
+**Option 2: CentOS server**  
+This version provides shell, no graphical user interface  
+Download CentOS iso image file http://lug.mtu.edu/centos/6.7/isos/x86_64/CentOS-6.7-x86_64-minimal.iso   
+Configure the VM similar to CentOS Desktop  
+Start up VM  
+Follow instructions to install VM  
+After reboot, login to shell  
+Check network settings using "ifconfig". If you only see "lo", you will have to change network configuration, set ONBOOT to "yes", Example below:  
+[root@localhost ~]# cat /etc/sysconfig/network-scripts/ifcfg-eth0    
+DEVICE=eth0  
+HWADDR=08:00:27:E2:5C:A8  
+TYPE=Ethernet  
+UUID=c5e917b3-6caa-4167-b85f-0d7a06532f66  
+ONBOOT=yes  
+NM_CONTROLLED=yes  
+BOOTPROTO=dhcp  
+Then bring up the interface by issuing command "ifconfig up"  
 1. Start up CentOS VM  
-Access Console
+Access Console  
+You can access console using SSH client, find out the IP of your CentOS by issuing "ifconfig eth0"  
+Note that the default network configuration for the VM is "NAT", you may not be able to connect directly to port 22 of The VM's IP. You can shutdown the VM, then access Settings>Network, change Adapter to "Bridged Adapter", start up the VM again, its IP should be accessible from SSH client  
 
 # Django/Python setup
 1. Enable EPEL repo  
@@ -45,10 +70,10 @@ echo "/opt/python/lib/python3.5" > /etc/ld.so.conf.d/python35.conf
 echo "/opt/python/lib" >> /etc/ld.so.conf.d/python35.conf  
 ldconfig
 
-1. (Optional) download apache  
+1. **(Optional)** download apache  
 yum install httpd mod_ssl httpd-devel  
 
-1. (Optional) compile mod_wsgi if necessary  
+1. **(Optional)** compile mod_wsgi if necessary  
 wget "https://github.com/GrahamDumpleton/mod_wsgi/archive/4.2.8.tar.gz"  
 tar -xzf '4.2.8.tar.gz'  
 cd ./mod_wsgi-4.2.8  
@@ -66,13 +91,13 @@ Please try adding a new name server to /etc/resolv.conf, for example Google's
 nameserver 8.8.8.8  
 
 1. create virtualenv  
-* With the python version you like, for example python2.7  
-mkdir ~/newproject  
-cd ~/newproject  
-virtualenv newenv --python=python2.7  
+With the python version you like, for example python3.5  
+mkdir ~/dir  
+cd ~/dir  
+virtualenv direnv --python=python3.5  
 
 1. activate the virtualenv  
-source newenv/bin/activate  
+source direnv/bin/activate  
 
 1. install django  
 pip install django  
@@ -83,24 +108,20 @@ django-admin --version
 1. deactivate the virtualenv  
 deactivate  
 
-1. start a new project  
+1. Follow Django tutorials if you haven't done that  
+For example
+**To create the project**  
 django-admin startproject projectname  
-
-1. to bootstrap the database  
+**To bootstrap the database**   
 python manage.py migrate  
-
-1. to create the admin user  
+**To create the admin user**  
 python manage.py createsuperuser  
-
-1. start the server  
-**MAKE SURE THAT THE FIREWALL RULE DOES NOT BLOCK ACCESS TO port 8000,  **
-otherwise it will NOT be accessible outside of the VM  
-python manage.py runserver 0.0.0.0:8000  
-
-1. start the app  
+**start the server**  
+_MAKE SURE THAT THE FIREWALL RULE DOES NOT BLOCK ACCESS TO port 8000, otherwise it will NOT be accessible outside of the VM_   
+python manage.py runserver 0.0.0.0:8000    
+**start the app**  
 python manage.py startapp polls  
-
-1. follow tutorial for more practices on how to use Django    
+**follow tutorial for more practices on how to use Django**    
 https://docs.djangoproject.com/en/1.8/intro/tutorial01/  
 
 # MySQL setup
