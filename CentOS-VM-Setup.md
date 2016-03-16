@@ -33,7 +33,7 @@ UUID=c5e917b3-6caa-4167-b85f-0d7a06532f66
 ONBOOT=yes  
 NM_CONTROLLED=yes  
 BOOTPROTO=dhcp  
-Then bring up the interface by issuing command "ifconfig up"  
+Then bring up the interface by issuing command "ifup eth0"  
 1. Start up CentOS VM  
 Access Console  
 You can access console using SSH client, find out the IP of your CentOS by issuing "ifconfig eth0"  
@@ -109,7 +109,7 @@ django-admin --version
 deactivate  
 
 1. Follow Django tutorials if you haven't done that  
-For example
+For example  
 **To create the project**  
 django-admin startproject projectname  
 **To bootstrap the database**   
