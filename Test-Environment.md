@@ -10,7 +10,7 @@ The models.py in master branch is derived from the latest schema, so you just ne
 python manage.py migrate
 
 # Test data generation  
-* For All Teams  
+* For DIR_Teams  
 LOAD DATA LOCAL INFILE "/opt/dir/tools/data/dir_teams.txt" INTO TABLE DiamondRough.DIR_Teams FIELDS TERMINATED BY ',' LINES TERMINATED BY '\n' (team_name, team_description);
 
 # Start up the server 
