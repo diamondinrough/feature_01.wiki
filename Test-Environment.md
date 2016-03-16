@@ -17,6 +17,6 @@ LOAD DATA LOCAL INFILE "/opt/dir/tools/data/dir_teams.txt" INTO TABLE DiamondRou
 cd /opt/dir  
 source direnv/bin/activate  
 cd sitedir  
-python manage.py runserver 0.0.0.0:80
+python manage.py runserver 0.0.0.0:80  
 **Wechat integration does not like port other than 80**  
  
