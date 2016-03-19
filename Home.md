@@ -2,7 +2,7 @@
 
 # Project Information
 [Project Overview](https://github.com/diamondinrough/feature_01/wiki/Project-Overview)  
-[Development Process](https://github.com/diamondinrough/feature_01/wiki/Process)  
+[Agile Process](https://github.com/diamondinrough/feature_01/wiki/Process)  
 [The Team](https://github.com/diamondinrough/feature_01/wiki/Team)  
 [Team Assignments](https://github.com/diamondinrough/feature_01/wiki/Group-Assignments)  
 [Meeting Summary](https://github.com/diamondinrough/feature_01/wiki/Meeting-Summary)  
