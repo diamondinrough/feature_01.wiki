@@ -10,8 +10,9 @@ Send your GitHub account to Jason so that he can invite you into the project.
 1. **Install Django/Python**  
 Since we will be using Django for this project, so please setup Django in your computer.   
 Follow the steps YeCheng documented in wiki if you have Windows [Windows Setup](https://github.com/diamondinrough/feature_01/wiki/Windows-Setup).   
-Follow Michelle's document if you want to use CentOS 6: [CentOS 6 Setup](https://github.com/diamondinrough/feature_01/wiki/CentOS-VM-Setup).   
-Of course you can refer to https://www.djangoproject.com/ for official doc 
+Follow Michelle's document if you want to use CentOS 6: [CentOS VM Setup](https://github.com/diamondinrough/feature_01/wiki/CentOS-VM-Setup).   
+**_Since our production server is running CentOS, it is recommended to use a CentOS Setup_**  
+Of course you can refer to https://www.djangoproject.com/ for official doc   
 Visit https://www.python.org/ for Python help document   
 
 1. **Take Django Tutorial (optional)**  
