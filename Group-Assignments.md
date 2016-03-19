@@ -1,3 +1,5 @@
+**These are the assignments for every new team member**  
+
 1. **Change your Alias DIR Wechat group**  
 Please change your nick name to the following format: Name-role-grade.   
 The role means the area that you are interested in: GUI, Backend, QA.   
