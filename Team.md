@@ -13,8 +13,7 @@ Addison (Graphic Designer)
 Alex   
 Aaron   
 Bryan   
-Chris   
-Cindy        
+Chris         
 Fan   
 Jack (Liang)      
 Jessica  
