@@ -1,4 +1,25 @@
-# 3/11/2015, Weekly meeting
+# 3/18/2016, Weekly meeting  
+* The 4 developers demoed milestone #1   
+* Went thru the module communication flow in detail 
+* Defined scope and assigned tasks for milestone #2, which will due in two weeks (4/1)  
+Jessica to integrate Landing page with Controller   
+YuCheng to implement All Tasks page  
+Warren to implement Team Detail page and Task Detail page  
+Michelle to implement backend support for All Tasks and Team Detail page  
+Bryan to implement backend support for Task Detail page   
+* Refined code checkin/delivery process 
+When developer is ready to check in new changes, create a new branch based on Master branch  
+In DIR chat group, give PMs and fellow developers a heads up on upcoming check in    
+Merge your new changes into this new branch  
+Test your changes with local CentOS VM  
+Submit the changes to GitHub 
+Create a Pull Request and inform PMs  
+PMs will merge your branch into Master branch  
+PMs will notify the group it is now ready for another delivery/check in  
+* Recommended develoeprs to have unified testing environment  
+* Discussed possibility of move meeting time ealier. The current time seemed to be the best choice for now. Will try to finish meeting within an hour.   
+ 
+# 3/11/2016, Weekly meeting
 * Bryan demoed Wechat integration written in Python    
 * Jessica demoed landing page 
 * Reviewed database schema. The 3/18 milestone will involves two tables: Personnel and Teams  
