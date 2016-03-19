@@ -5,8 +5,8 @@
 [Agile Process](https://github.com/diamondinrough/feature_01/wiki/Process)  
 [The Team](https://github.com/diamondinrough/feature_01/wiki/Team)  
 [Team Assignments](https://github.com/diamondinrough/feature_01/wiki/Group-Assignments)  
-[Meeting Summary](https://github.com/diamondinrough/feature_01/wiki/Meeting-Summary)  
 [Developer's Guideline](https://github.com/diamondinrough/feature_01/wiki/Developer's-Guideline)  
+[Implementation Plan](https://github.com/diamondinrough/feature_01/wiki/Implementation-Planning)  
 
 **Development Environment Setup**   
 [Windows Setup](https://github.com/diamondinrough/feature_01/wiki/Windows-Setup)  
@@ -15,10 +15,6 @@
 
 **Coding Educational Materials for Project**   
 [Coding Reference materials ](https://github.com/diamondinrough/feature_01/wiki/Coding-Reference-Doc-for-DIR-Project)  
-
-**Design/Implementation Detail**  
-[Database Schema](https://github.com/diamondinrough/feature_01/wiki/Schema)  
-[Implementation Plan](https://github.com/diamondinrough/feature_01/wiki/Implementation-Planning)  
  
 **Weekly meeting**  
 We have weekly meeting every Friday. The main purpose is for status update.  
@@ -26,6 +22,9 @@ Time: 6PM Pacific time, 9PM Eastern time, 9AM (Saturday) Beijing time
 Duration: 1~2 hours  
 Media: Webex  
 The Webex link will be released to Profession Lu's Engineering chat group 30 minutes prior to the meeting  
+[How to Join Webex meeting](https://github.com/diamondinrough/feature_01/wiki/How-to-Join-a-WebEx-Network-Meeting)  
+[Webex Meeting Rules](https://github.com/diamondinrough/feature_01/wiki/WebEx-Meeting-Rules)  
+[Meeting Summary](https://github.com/diamondinrough/feature_01/wiki/Meeting-Summary)  
 
 
 # Can I participate?
