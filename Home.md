@@ -5,7 +5,8 @@
 [Development Process](https://github.com/diamondinrough/feature_01/wiki/Process)  
 [The Team](https://github.com/diamondinrough/feature_01/wiki/Team)  
 [Team Assignments](https://github.com/diamondinrough/feature_01/wiki/Group-Assignments)  
-[Meeting Summary](https://github.com/diamondinrough/feature_01/wiki/Meeting-Summary)
+[Meeting Summary](https://github.com/diamondinrough/feature_01/wiki/Meeting-Summary)  
+[Developer's Guideline](https://github.com/diamondinrough/feature_01/wiki/Developer's-Guideline)  
 
 **Development Environment Setup**   
 [Windows Setup](https://github.com/diamondinrough/feature_01/wiki/Windows-Setup)  
