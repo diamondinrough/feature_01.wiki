@@ -4,7 +4,7 @@ For example, VirtualBox
 Download Virtualbox from https://www.virtualbox.org/wiki/Downloads  
 
 1. Download and Install a CentOS VM  
-**Option 1: CentOS Desktop**  
+**Option 1(Recommended): CentOS Desktop**  
 CentOS desktop provides a graphic user interface
 Download CentOS iso image file http://lug.mtu.edu/centos/6.7/isos/x86_64/CentOS-6.7-x86_64-LiveDVD.iso  
 Follow instruction to create a Virtual Machine for CentOS   https://wiki.centos.org/HowTos/Virtualization/VirtualBox/CentOSguest  
@@ -36,12 +36,26 @@ BOOTPROTO=dhcp
 Then bring up the interface by issuing command "ifup eth0"  
 1. Start up CentOS VM  
 Access Console  
-You can access console using SSH client, find out the IP of your CentOS by issuing "ifconfig eth0"  
+With CentOS desktop, you can use "Terminal" from within desktop.  
+You can also access console using SSH client, for example, putty. Here are the steps:  
+**Make sure if sshd service is running**  
+service sshd status  
+**If not running, start it up**  
+service sshd start  
+**Find out the IP of your CentOS VM**  
+ifconfig eth0   
+**Then connect to this IP using your SSH client**  
 Note that the default network configuration for the VM is "NAT", you may not be able to connect directly to port 22 of The VM's IP. You can shutdown the VM, then access Settings>Network, change Adapter to "Bridged Adapter", start up the VM again, its IP should be accessible from SSH client  
+If you are DHCP to assign the IP address for your CentOS VM, when IP is changed, this would cause connection failure from your client, you would then need to find out the new IP and connect again. So it is not ideal if the IP keeps changing, unless you can configuration a static IP or your DHCP configuration will keep the same IP assignment for the session  
 
 # Django/Python setup
+1. change into root  
+su -  
+then provide your root password  
+Although this is not a recommended in general, since it is your own VM, should be OK  
+
 1. Enable EPEL repo  
-sudo yum install epel-release  
+yum install epel-release  
 
 1. Ready development environment  
 yum groupinstall development  
@@ -60,7 +74,7 @@ ln -s /usr/local/bin/python3.5 /usr/bin/python3.5
 echo "/usr/local/lib/python3.5" > /etc/ld.so.conf.d/python35.conf  
 echo "/usr/local/lib" >> /etc/ld.so.conf.d/python35.conf  
 ldconfig  
-**Option 2: If you want to change default installation location**  
+**Option 2 (Recommended): If you want to change default installation location**  
 Specify --prefix if you want to install all python files to a specific directory:   
 CXX=g++ ./configure --enable-shared --quiet --prefix /opt/python    
 make  
@@ -92,8 +106,9 @@ nameserver 8.8.8.8
 
 1. create virtualenv  
 With the python version you like, for example python3.5  
-mkdir ~/dir  
-cd ~/dir  
+mkdir /opt/dir  
+cd /opt/dir  
+_**using "/opt" to match with our production server, your can create the virtual environment somewhere else for your practice project**_   
 virtualenv direnv --python=python3.5  
 
 1. activate the virtualenv  
@@ -139,21 +154,23 @@ yum install mysql-devel
 1. start mysql server with default config  
 service mysqld start  
 
+1. To make mysql server startup automatically on your next boot of the VM  
+chkconfig mysqld on
+
 1. find temporary root password for mysql  
 grep 'temporary password' /var/log/mysqld.log  
 
 1. use mysql client to change root password  
 mysql -uroot -p  
-ALTER USER 'root'@'localhost' IDENTIFIED BY 'MyNewPass4!'; 
+ALTER USER 'root'@'localhost' IDENTIFIED BY 'MyNewPass4!';  
 
 1. use mysql client to create the database for your app  
 create database <database name>;  
 
 1. start virtualdev  
-pip install MySQL-python   
-** mysql-python does not support Python 3. For python 3 do: pip install mysqlclient   
+pip install mysqlclient         
 
-1. change Django project setting  
+1. change Django project setting for your practice Django project   
 DATABASES = {  
     'default': {  
         'ENGINE': 'django.db.backends.mysql',   
@@ -179,8 +196,7 @@ python manage.py runserver 0.0.0.0:8000
 yum install libcurl-devel  
 pip install pycurl  
 
-## install mysqlclient  
-This is an alternative solution if you are using python3, with which the mysql-python is incompatible  
-If you did not install mysql server, run the followings  
+## install mysqlclient 
+This is only necessary if you did not install mysql-server in the VM but would like to install mysqlclient, so that yor app can connect to a remote MySQL server     
 yum install mysql-devel  
 pip install mysqlclient  
