@@ -7,16 +7,8 @@
 [Team Assignments](https://github.com/diamondinrough/feature_01/wiki/Group-Assignments)  
 [Developer's Guideline](https://github.com/diamondinrough/feature_01/wiki/Developer's-Guideline)  
 [Implementation Plan](https://github.com/diamondinrough/feature_01/wiki/Implementation-Planning)  
-
-**Development Environment Setup**   
-[Windows Setup](https://github.com/diamondinrough/feature_01/wiki/Windows-Setup)  
-[CentOS Server Setup](https://github.com/diamondinrough/feature_01/wiki/CentOS-VM-Setup)  
-[GitHub Tools](https://github.com/diamondinrough/feature_01/wiki/GitHub-Tools) 
-
-**Coding Educational Materials for Project**   
-[Coding Reference materials ](https://github.com/diamondinrough/feature_01/wiki/Coding-Reference-Doc-for-DIR-Project)  
  
-**Weekly meeting**  
+##  Weekly meeting  
 We have weekly meeting every Friday. The main purpose is for status update.  
 Time: 6PM Pacific time, 9PM Eastern time, 9AM (Saturday) Beijing time  
 Duration: 1~2 hours  
