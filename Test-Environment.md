@@ -37,7 +37,7 @@ In settings.py, change the DATABASE dictionary to look like this:
 
 database_cnf_path = '/opt/dir/etc/my.cnf'  
 DATABASES = {  
-    'default': {  
+{{indent}}'default': {  
         'ENGINE': 'django.db.backends.mysql',  
         'OPTIONS': {  
             'read_default_file': database_cnf_path  
