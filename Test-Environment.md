@@ -48,13 +48,12 @@ DATABASES = {
 Then create file my.cnf in /opt/dir/etc/
 Type these lines in my.cnf:
 
-[client]
-
-database = DiamondRough
-username = (your current user)
-password = (your mysql password)
-host = localhost
-port = 3306
+[client]  
+database = DiamondRough  
+username = (your current user)  
+password = (your mysql password)  
+host = localhost  
+port = 3306  
 
 
 Then do:
