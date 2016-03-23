@@ -32,7 +32,7 @@ python manage.py migrate
 If you run into error, follow the prompt, normally it asks you to run "python manage.py makemigrations" first.  
   
 # Start up the server 
-**Configuring a file to load options from**
+**Configuring a file to load options from outside of Django**  
 In settings.py, change the DATABASE dictionary to look like this:
 
     database_cnf_path = '/opt/dir/etc/my.cnf'  
