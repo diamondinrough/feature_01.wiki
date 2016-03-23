@@ -35,15 +35,15 @@ If you run into error, follow the prompt, normally it asks you to run "python ma
 **Configuring a file to load options from**
 In settings.py, change the DATABASE dictionary to look like this:
 
-database_cnf_path = '/opt/dir/etc/my.cnf'  
-DATABASES = {  
-{{indent}}'default': {  
-        'ENGINE': 'django.db.backends.mysql',  
-        'OPTIONS': {  
-            'read_default_file': database_cnf_path  
-        },  
+    database_cnf_path = '/opt/dir/etc/my.cnf'  
+    DATABASES = {  
+    'default': {  
+            'ENGINE': 'django.db.backends.mysql',  
+            'OPTIONS': {  
+                'read_default_file': database_cnf_path  
+            },  
+        }  
     }  
-}  
 
 Then create file my.cnf in /opt/dir/etc/
 Type these lines in my.cnf:
