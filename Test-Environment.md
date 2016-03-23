@@ -32,7 +32,31 @@ python manage.py migrate
 If you run into error, follow the prompt, normally it asks you to run "python manage.py makemigrations" first.  
   
 # Start up the server 
-**Make sure your MySQL database's access account configuration is the same as expected by the project, or you need to reconfiguration sitedir/settings.py accordingly**  
+**Configuring a file to load options from**
+In settings.py, change the DATABASE dictionary to look like this:
+
+database_cnf_path = '/opt/dir/etc/my.cnf'
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.mysql',
+        'OPTIONS': {
+            'read_default_file': database_cnf_path
+        },
+    }
+}
+
+Then create file my.cnf in /opt/dir/etc/
+Type these lines in my.cnf:
+
+[client]
+database = DiamondRough
+username = <your current user>
+password = <your mysql password>
+host = localhost
+port = 3306
+
+Then do:
+  
 cd /opt/dir  
 source direnv/bin/activate  
 cd sitedir  
