@@ -34,6 +34,8 @@ If you run into error, follow the prompt, normally it asks you to run "python ma
 # Start up the server 
 **Configuring a file to load options from outside of Django**  
 
+The DATABASES['default'] dictionary in settings.py should only have 'ENGINE' and 'OPTIONS'  
+
 Create file my.cnf in /opt/dir/etc/
 Type these lines in my.cnf:
 
