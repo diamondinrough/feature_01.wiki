@@ -1,5 +1,6 @@
 # Functional Flow
 ![Functional Flow](https://cloud.githubusercontent.com/assets/11450439/13911171/1fffb9ac-eeea-11e5-8206-febf081a5d87.png)   
+# Detail of Each Block  
 ## Wechat login
 1. Access the Webapp from within Wechat  
 1. Webapp will extract user's information  
@@ -20,6 +21,33 @@ The Hot Team definition: the group with most interests, which is gauged by the t
 The Landing page will display the hottest 4 groups  
 ### Most Recent Tasks
 The most recent tasks are based on the task creation date/time  
+
+## Team Detail
+1. This page display the detail of the Team, including the number of new tasks for the team  
+Definition of new task: Each task has three dates: creation, signup-due, completion. Any task that is still open for signup are new tasks.   
+Once signup-due is reached, the task no longer accept signup request.    
+1. End user can click on the "Join" button to request to join this team.
+1. If user does not have enough personal info on record, he/she will be directed to a page to complete his/her personal information first, which includes the followings:  
+Name (First Name, Last Name)  
+Location (City,Province/State, Country)  
+Occupation  
+Resume (Talent or expectation from joining team or project)  
+1. A form needs to be filled out with below info:  
+Contact Info (Wechat or QQ ID)  
+Self-introduction (Talent or Expectation from joining the team)  
+**_If user has signup before, should this info be saved and no longer be asked everytime he/she signup a new team or task?_**  
+1. Administrator will review the request, then approve or reject the request  
+
+## Task Detail  
+This page display the detail for a tasks  
+1. If the task is still open for signup (not pass the signup-due date yet), user can click on the "Join" button to request to join this task.  
+1. If user does not have enough personal info on record, he/she will be directed to a page to complete his/her personal information first, which includes the followings:  
+Name (First Name, Last Name)  
+Location (City,Province/State, Country)  
+Occupation  
+Self-introduction (Talent or expectation from joining team or project)  
+1. User will be asked to confirm joining the task, if user choose "yes" and the request is successfully processed by backend, a message will be displayed to user that he/she has joined the task successfully.      
+  
 
 
 
