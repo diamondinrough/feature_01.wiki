@@ -47,7 +47,8 @@ Location (City,Province/State, Country)
 Occupation  
 Self-introduction (Talent or expectation from joining team or project)  
 1. User will be asked to confirm joining the task, if user choose "yes" and the request is successfully processed by backend, a message will be displayed to user that he/she has joined the task successfully.      
-  
 
+# Open Questions
+1. Having users to apply for any tasks without being part of any team. But that may pose some questions, such as "will those users be considered as part of the team when counting total team members for a task?".  What is the difference between a user being approved into a team and a user who just participate in any tasks. Does the approved users have anything to do with the "executive_team_member" status? Do we need the executive_team_member field?
 
 
