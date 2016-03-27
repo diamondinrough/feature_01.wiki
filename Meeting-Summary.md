@@ -1,3 +1,10 @@
+# 3/25/2016, Weekly meeting
+* Bryan, Warren, Chris, Michelle and YuCheng updated their status
+* Developers will check in their code for milestone #2 by Sunday to allow time for small bug fixes before demo  
+* Warren will work with Chris on connecting Landing page's most recent task section with backend  
+* Jeremy presented the functional flowchart, a translation of the Chinese flowchart and reflected conversations with Product Manager during the week  
+* XiaoLing presented the schema which was updated according to latest product detail requirement    
+ 
 # 3/18/2016, Weekly meeting  
 * The 4 developers demoed milestone #1   
 * Went thru the module communication flow in detail 
