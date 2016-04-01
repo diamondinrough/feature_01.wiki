@@ -18,10 +18,10 @@ python manage.py migrate
 If you run into error, follow the prompt, normally it asks you to run "python manage.py makemigrations" first.  
 
 # Test data generation 
-* Access mysql shell from tools/data, and type
-USE diamondrough;
-SOURCE load_data.sql;
-* To create a new set of data, use python to run datagen.py
+* Access mysql shell from tools/data, and type 
+USE diamondrough; 
+SOURCE load_data.sql; 
+* To create a new set of data, use python to run datagen.py 
 
 # Download latest source  
 Either from Master branch or the branch that has your new code  
