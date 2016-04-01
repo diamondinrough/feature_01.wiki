@@ -36,7 +36,7 @@ If you run into error, follow the prompt, normally it asks you to run "python ma
 
 The DATABASES['default'] dictionary in settings.py should only have 'ENGINE' and 'OPTIONS'  
 
-Create file my.cnf in /opt/dir/etc/
+Create file my.cnf in /opt/dir/etc/  
 Type these lines in my.cnf:
 
 [client]  
