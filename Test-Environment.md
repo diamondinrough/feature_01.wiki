@@ -1,16 +1,16 @@
 # Database initialization  
 Visit http://dev.mysql.com/doc/refman/5.7/en/mysql.html for help on how to use mysql's command shell  
 If you don't have a database yet, you need to initialize it  
-* Login to mysql shell  
+* Login to mysql shell from tools/data 
 mysql -u root -p  
 * Run the init.sql to create database and tables  
-source init.sql  
-* Database name is DiamondRough  
+source ../init.sql;  
+* Database name is diamondrough  
 * You can explore the table schema  
-use DiamondRough;  
+use diamondrough;  
 show tables;  
-describe DIR_Teams;  ==> This shows the DIR_Teams table's definition  
-select * from DIR_Teams; ==> This shows all the content in DIR Teams table  
+describe dir_team;  ==> This shows the dir_team table's definition  
+select * from dir_team; ==> This shows all the content in the dir_team table  
 If you want to learn more queries, visit http://dev.mysql.com/doc/refman/5.7/en/tutorial.html  
 * Django migration  
 The models.py in master branch is derived from the latest schema, so you just need to run the below command to inform Django about the change  
@@ -19,8 +19,8 @@ If you run into error, follow the prompt, normally it asks you to run "python ma
 
 # Test data generation  
 * Access mysql shell from tools/data, and type  
-USE diamondrough;  
-SOURCE load_data.sql;  
+use diamondrough;  
+source load_data.sql;  
 * To create a new set of data, use python to run datagen.py  
 
 # Download latest source  
