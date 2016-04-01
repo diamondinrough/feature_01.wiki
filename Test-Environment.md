@@ -1,7 +1,7 @@
 # Database initialization  
 Visit http://dev.mysql.com/doc/refman/5.7/en/mysql.html for help on how to use mysql's command shell  
 If you don't have a database yet, you need to initialize it  
-* Login to mysql shell from tools/data 
+* Login to mysql shell from tools/data  
 mysql -u root -p  
 * Run the init.sql to create database and tables  
 source ../init.sql;  
