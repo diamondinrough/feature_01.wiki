@@ -17,11 +17,12 @@ The models.py in master branch is derived from the latest schema, so you just ne
 python manage.py migrate
 If you run into error, follow the prompt, normally it asks you to run "python manage.py makemigrations" first.  
 
-# Test data generation  
-* Access mysql shell from tools/data, and type  
+# Test data  
+* To load test data into diamondrough, access mysql shell from tools/data, and type  
 use diamondrough;  
 source load_data.sql;  
 * To create a new set of data, use python to run datagen.py  
+python datagen.py
 
 # Download latest source  
 Either from Master branch or the branch that has your new code  
