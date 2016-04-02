@@ -1,3 +1,21 @@
+# 4/1/2016, Weekly meeting
+* Status update  
+Bryan finished the backend support for Task detail  
+Chris finished "Most Recent task" backend support and test data generation  
+Michelle finished backend support for "All tasks" and some functions to support "Team Detail" page  
+Warren finished the Landing page integration with "Most Recent task" backend, finished team detail page UI code and waiting for integration with backend   
+YuCheng finished All Tasks UI and Task Detail UI. Currently working on integration with backend  
+* Discussed and decided on a couple implementation standards   
+Use CamelCase for function names  
+Backend and GUI communication will be done using Python dictionary  
+One GUI will call one backend function and that one backend function will provide all information the GUI needs in one JSON document (Python dictionary). The dictionary key will be derived from field name whenever applicable. Multiple values for a single key will be provided in the format of list. In the situation of no matching record found, backend will return an empty dictionary. Backend developer will provide a sample JSON document in GUI issue      
+UI will be implemented following the moc design  
+* Prepare for demo Saturday  
+Warren will do the presentation:  
+Landing page --> All Teams --> Team Detail
+Landing page --> Task detail
+Wiki info  
+ 
 # 3/25/2016, Weekly meeting
 * Bryan, Warren, Chris, Michelle and YuCheng updated their status
 * Developers will check in their code for milestone #2 by Sunday to allow time for small bug fixes before demo  
