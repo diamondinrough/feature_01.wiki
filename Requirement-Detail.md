@@ -35,7 +35,7 @@ Resume (Talent or expectation from joining team or project)
 1. A form needs to be filled out with below info:  
 Contact Info (Wechat or QQ ID)  
 Self-introduction (Talent or Expectation from joining the team)  
-**_If user has signup before, should this info be saved and no longer be asked everytime he/she signup a new team or task?_**  
+Even if user has signup before, he/she will be asked everytime he/she signup a new team or task, since the situation may be different thus info will be different    
 1. Administrator will review the request, then approve or reject the request  
 
 ## Task Detail  
