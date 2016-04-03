@@ -1,5 +1,5 @@
 # Functional Flow
-![Functional Flow](https://cloud.githubusercontent.com/assets/11450439/13911171/1fffb9ac-eeea-11e5-8206-febf081a5d87.png)   
+![Functional Flow](https://cloud.githubusercontent.com/assets/11450439/14235772/944be984-f9bc-11e5-954a-5062816f7101.png)   
 # Detail of Each Block  
 ## Wechat login
 1. Access the Webapp from within Wechat  
