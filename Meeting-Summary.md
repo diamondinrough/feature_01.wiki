@@ -1,7 +1,20 @@
 # 4/15/2016, Weekly meeting
 * Status update and demo of milestone #3  
+Refactored some backend functions so that it is cleaner and better organized  
+Completed functional flows as of now:   
+Landing page --> All Team --> Team Detail --> Task Detail  
+Landing page --> All Tasks --> Task Detail  
+Landing page (Hot Teams) --> Team Detail --> Task Detail  
+Landing page (Recent Tasks) --> Task Detail  
 * Review tasks for milestone #4  
+Session control  
+I18N/L10N research and implementation demo  
+Profile display  
+Profile setting  
 * GitHub training and process discussion  
+System Advisor Mimi conducted a thorough GitHub training for the team  
+We will come up with a version control process that developer will follow going forward  
+We will collect feedback/suggestion on subjects for potential training that the DIR team may host during summer time  
 
 # 4/1/2016, Weekly meeting
 * Status update  
@@ -17,8 +30,8 @@ One GUI will call one backend function and that one backend function will provid
 UI will be implemented following the moc design  
 * Prepare for demo Saturday  
 Warren will do the presentation:  
-Landing page --> All Teams --> Team Detail
-Landing page --> Task detail
+Landing page --> All Teams --> Team Detail  
+Landing page --> Task detail  
 Wiki info  
  
 # 3/25/2016, Weekly meeting
