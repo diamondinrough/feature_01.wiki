@@ -1,3 +1,8 @@
+# 4/15/2016, Weekly meeting
+* Status update and demo of milestone #3  
+* Review tasks for milestone #4  
+* GitHub training and process discussion  
+
 # 4/1/2016, Weekly meeting
 * Status update  
 Bryan finished the backend support for Task detail  
