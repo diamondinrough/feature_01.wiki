@@ -1,7 +1,7 @@
 # Traditional Waterfall Process
 ![Waterfall](http://www.umsl.edu/~hugheyd/is6840/images/Waterfall_model.png)
 # Agile Process
-![Agile](http://intersoftdatalabs.org/images/agileMethodology.jpg)
+![Agile](http://www.screenmedia.co.uk/media/135946/agile-methodolody_695x260.jpg)
  
 # Our Process
 We will adopt a "hybrid" Agile process  
