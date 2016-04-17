@@ -59,7 +59,7 @@ yum install epel-release
 
 1. Ready development environment  
 yum groupinstall development  
-yum install zlib2-devel openssl-devel sqlite-devel bzip2-devel python-devel openssl-devel openssl-perl libjpeg-turbo libjpeg-turbo-devel zlib-devel giflib ncurses-devel gdbm-devel xz-devel tkinter readline-devel tk tk-devel kernel-headers glibc libpng gcc-c++  
+yum install openssl-devel sqlite-devel bzip2-devel python-devel openssl-devel openssl-perl libjpeg-turbo libjpeg-turbo-devel zlib-devel giflib ncurses-devel gdbm-devel xz-devel tkinter readline-devel tk tk-devel kernel-headers glibc libpng gcc-c++  
 
 1. Get the python version you would like to install that supports Django version  
 For example, 3.5.1, which is compatible with Django 1.9 at the moment    
