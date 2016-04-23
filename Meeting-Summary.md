@@ -3,9 +3,9 @@
 Bryan demoed how to use session to store information  
 Warren demoed how to implement I18N/L10N using Django Framework  
 Michelle showed her implementation of profile backend  
-* Next week's tasks
-Bryan to update wechat function to save "person_id" to session  
-Bryan to provide a setperson URL to save specific "person_id" to session  
+* Next week's tasks  
+Bryan to update wechat function to save "person_id" to session    
+Bryan to provide a setperson URL to save specific "person_id" to session    
 Michelle and Yucheng to finish up profile page, so that Warren and Chris can integrate the profile setting page  
 Warren to provide a down/up arrow on Team Detail page to expand/retract tasks list for the team  
 
