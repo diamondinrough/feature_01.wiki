@@ -58,4 +58,8 @@ python manage.py runserver 0.0.0.0:80
 **Wechat integration does not like port other than 80**  
 Launch browser from CentOS Dekstop then type http://localhost:80/appuser  
 If you want to access the application from outside of CentOS Desktop, the easiest way is to have CentOS configured with Bridge Adapter, then change CentOS firewall rule to enable HTTP, then you can access the GUI by typing the http://<VM's IP>:80/appuser  
- 
+
+# Session Handling
+* To set a session, go to the landing page and add ../setpersonid/(session id number to be set).
+* To verify a session has been set, check ../getpersonid and the current session will be shown.
+* Close the browser to reset the session.
