@@ -1,3 +1,21 @@
+# 4/29/2016, Weekly meeting  
+* Status update
+Bryan completed the code that save person_id to session with Wechat integration  
+Yucheng completed the GUI code for profile, working on integration with Backend  
+Yucheng will look into dynamic team filter on All Task page so that it does not require a round trip to Server  
+Warren completed the GUI framework for profile setting, will integrate with backend in next milestone  
+Warren did some experiment on how to expand and retract displayed tasks for Team Detail page, will fine-tune the implementation in next milestone  
+Warren will check in I18N code to his own branch so that it is available to be tested in a different environment  
+* Next milestone  
+Finish up Profile and Profile Setting   
+* Checkin process  
+Developer will NOT check in code directly to master branch  
+Developer will check in code to their own branch  
+Developer will create pull request when code is ready  
+Developer will request reviews from developers with most recent checkins of the affected source file, by adding comment to pull request and '@' the developers' GitHub IDs  
+Reviewer will review code changes in pull request and approve them or suggest updates  
+PM will merge pull request upon having approvals from all reviewers  
+
 # 4/22/2016, Weekly meeting  
 * Status update  
 Bryan demoed how to use session to store information  
