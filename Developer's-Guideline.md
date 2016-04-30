@@ -14,15 +14,22 @@ Refer to [Testing Notes](https://github.com/diamondinrough/feature_01/wiki/Test-
 
 # Delivery/Check-in process  
 1. When developer is ready to check in new changes, create a new branch based on Master branch  
-1. In DIR chat group, give PMs and fellow developers a heads up on upcoming check in    
 1. Merge your new changes into this new branch  
 1. Test your changes with local CentOS VM  
 1. Submit the changes to GitHub 
 1. Create a Pull Request and inform PMs  
+1. In DIR chat group, give PMs and fellow developers a note about the new pull request  
+1. The developer that has the previous pull request merged will review/test the changes in this new branch. If everything is fine, authorize the merge by leaving a comment in pull request     
 1. PMs will merge your branch into Master branch  
 1. PMs will notify the group it is now ready for another delivery/check in  
 
-We use GitHub as our source repository  
+## GitHub Usage  
+* Initialize your local repository  
+git clone https://github.com/diamondinrough/feature_01.git  
+* Create a branch from master  
+git pull origin master  
+git checkout -b <branch-name>  
+
 Refer to [GitHub Tools](https://github.com/diamondinrough/feature_01/wiki/GitHub-Tools) for some useful information on the tools for GitHub   
 
 # Coding Educational Materials 
