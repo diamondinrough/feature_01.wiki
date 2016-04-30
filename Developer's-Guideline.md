@@ -17,10 +17,9 @@ Refer to [Testing Notes](https://github.com/diamondinrough/feature_01/wiki/Test-
 1. Merge your new changes into this new branch  
 1. Test your changes with local CentOS VM  
 1. Submit the changes to GitHub 
-1. Create a Pull Request and inform PMs  
-1. In DIR chat group, give PMs and fellow developers a note about the new pull request  
-1. The developer that has the previous pull request merged will review/test the changes in this new branch. If everything is fine, authorize the merge by leaving a comment in pull request     
-1. PMs will merge your branch into Master branch  
+1. Create a Pull Request and inform reviews by adding a comment in Pull request (press "@" will show a list of developer's IDs)     
+1. The reviewers will review the code and comment in Pull request with message of approval or suggestion of further update         
+1. Once all reviewers approve the changes, PMs will merge your Pull request into Master branch  
 1. PMs will notify the group it is now ready for another delivery/check in  
 
 ## GitHub Usage  
