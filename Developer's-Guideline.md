@@ -22,12 +22,40 @@ Refer to [Testing Notes](https://github.com/diamondinrough/feature_01/wiki/Test-
 1. Once all reviewers approve the changes, PMs will merge your Pull request into Master branch  
 1. PMs will notify the group it is now ready for another delivery/check in  
 
-## GitHub Usage  
+## GitHub Usage 
+### GitHub command line 
+If you are using Linux environment, for example, CentOS, you may find it is handy to use Git command line. Some common commands
 * Initialize your local repository  
 git clone https://github.com/diamondinrough/feature_01.git  
-* Create a branch from master  
-git pull origin master  
-git checkout -b <branch-name>  
+* Setup the github account  
+git remote set-url origin https://_your_github_accoun_@github.com/diamondinrough/feature_01.git  
+* Setup your email address  
+git config user.email _your email address_ 
+* Create a branch based on the current branch  
+git branch <branch-name>  
+* Create a branch based on master  
+git branch master (switch to master first)  
+git branch <branch-name) (create the new branch with specified name)  
+* Check to see what branch you are at  
+git branch
+The one with "*" is the one in use  
+* Add new file or track new changes to the existing file  
+git add myfile  
+* Commit tracked changes to local repository  
+git commit -m "my commit message"
+* Push changes from local repository to remote repository  
+git push
+* If the branch is newly created locally    
+git push -u origin mybranch  
+* Rebase  
+git rebase <source branch>  
+for example, git rebase master, this will pull the changes from master into your current branch  
+If there is conflict, you need to resolve it by opening the file and updating the session that is identified by ">>>>HEAD"
+and check in the changes to your local branch   
+
+### GitHub desktop    
+If you are using Windows environment, you can use GitHub desktop, which has a graphical user interface    
+https://desktop.github.com/    
 
 Refer to [GitHub Tools](https://github.com/diamondinrough/feature_01/wiki/GitHub-Tools) for some useful information on the tools for GitHub   
 
