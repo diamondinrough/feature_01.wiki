@@ -32,13 +32,15 @@ git remote set-url origin https://_your_github_accoun_@github.com/diamondinrough
 * Setup your email address  
 git config user.email _your email address_ 
 * Create a branch based on the current branch  
-git branch <branch-name>  
+git branch _branch-name_  
 * Create a branch based on master  
 git branch master (switch to master first)  
-git branch <branch-name) (create the new branch with specified name)  
+git branch _branch-name_ (create the new branch with specified name)  
 * Check to see what branch you are at  
 git branch
 The one with "*" is the one in use  
+* Switch to a different branch  
+git checkout _branch-name_  
 * Add new file or track new changes to the existing file  
 git add myfile  
 * Commit tracked changes to local repository  
