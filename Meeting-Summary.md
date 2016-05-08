@@ -1,4 +1,4 @@
-# 5/7/2016, Weekly meeting  
+# 5/6/2016, Weekly meeting  
 * Status update  
 Yucheng is waiting for Michelle's backend to provide a missing couple fields  
 Michelle need to test her changes over the weekend
