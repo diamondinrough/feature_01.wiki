@@ -1,3 +1,16 @@
+# 5/7/2016, Weekly meeting  
+* Status update  
+Yucheng is waiting for Michelle's backend to provide a missing couple fields  
+Michelle need to test her changes over the weekend
+Warren has completed the function for profile setting and demo the function. He will do some enhancement on look & feel and will checkin over the weekend  
+The I18N implementation is not yet stable, we will shelf it for now and focus on finishing the functional pieces  
+* Next week's tasks  
+Warren to work on expand/retract button for tasks on Team Detail page  
+Yucheng and Michelle to finish profile GUI if it is not completed over the weekend  
+Yucheng to enhance All Task page using Java script to filter tasks by team  
+Bryan to work on Team admin  
+Christ to work on Task admin
+
 # 4/29/2016, Weekly meeting  
 * Status update
 Bryan completed the code that save person_id to session with Wechat integration  
