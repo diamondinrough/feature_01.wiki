@@ -1,3 +1,28 @@
+# 5/20/2016, Weekly meeting
+* Git training  
+* Role assignment  
+Bryan: Project Manager  
+Chris: Architect  
+Warren: Product Manager  
+* Next week's task  
+Chris to research issue on production server that external database configuration does not seemed to work  
+Warren to complete profile setting GUI  
+Yucheng to integrate profile GUI with Chris backend function  
+Bryan to provide checkMemberStatus() function for Yucheng's Join Team GUI  
+
+# 5/13/2016, Weekly meeting  
+* Status update  
+The integration of Profile GUI and backend was not successful. The backend did not provide any data for the GUI. Michelle will look into that during weekend  
+Warren finished Profile Setting GUI, created pull request for the I18N, Profile setting GUI. But there were conflicts with master branch. Will need to merge with latest master and resolve conflicts  
+Bryan completed Admin GUI for team and personnel table  
+Chris completed Admin GUI for all tables  
+* Next week's task  
+Warren to fix conflict with master branch  
+Michelle to fix the profile backend issue  
+Yucheng to implement Join Team GUI  
+Bryan to implement Join Team backend  
+Chris to update profile backend function to provide education and employment info sorted by most recent first  
+
 # 5/6/2016, Weekly meeting  
 * Status update  
 Yucheng is waiting for Michelle's backend to provide a missing couple fields  
