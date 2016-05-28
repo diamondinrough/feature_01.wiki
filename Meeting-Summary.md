@@ -196,10 +196,10 @@ Remaining tasks:
 * Github training (Jason)
 
 # 5/27/2016, Weekly Meeting
-*Bryan and Warren status update  
-*Display tasks, personal profile page and personal profile page back end  
-*Fine tune profile settings, team detail page link to profile page assigned to Warren  
-*Review database schema assigned to Michelle
-*Research Apache integration with Django assigned to Chris  
-*Review and approve join team request, complete personal information backend assigned to Bryan
-*Complete personal information GUI assigned to Yucheng
+* Bryan and Warren status update  
+* Display tasks, personal profile page and personal profile page back end  
+* Fine tune profile settings, team detail page link to profile page assigned to Warren  
+* Review database schema assigned to Michelle
+* Research Apache integration with Django assigned to Chris  
+* Review and approve join team request, complete personal information backend assigned to Bryan
+* Complete personal information GUI assigned to Yucheng
