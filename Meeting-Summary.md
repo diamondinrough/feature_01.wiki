@@ -203,3 +203,9 @@ Remaining tasks:
 * Research Apache integration with Django assigned to Chris  
 * Review and approve join team request, complete personal information backend assigned to Bryan
 * Complete personal information GUI assigned to Yucheng
+
+# 6/3/2016, Weekly Meeting
+* Warren, Bryan, Chris, Yucheng status update
+* Chris demo production server
+* Warren given Complete personal information: GUI + Join Team Request: GUI
+* Join Task Request and Team Detail Page Link moved out of Milestone 7
