@@ -125,7 +125,7 @@ service httpd start
 ```
   
 Test to see if it works by going to localhost/appuser in a browser  
-If you get a 403 forbidden error:  
+**If you get a 403 forbidden error:**  
 You must make the path to your django project executable.  
 For example, I had my project in /root/ which had permissions rwxr-x---, so I had to do:  
 ```
