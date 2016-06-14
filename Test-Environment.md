@@ -135,3 +135,4 @@ For example, I had my project in /root/ which had permissions rwxr-x---, so I ha
 cd /
 chmod o+x root
 ```
+Then restart httpd
