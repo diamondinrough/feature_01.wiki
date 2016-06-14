@@ -78,6 +78,8 @@ Create file wsgi.conf in /etc/httpd/conf.d/ and enter:
 ```
 LoadModule wsgi_module /root/dir/direnv/lib/python3.5/site-packages/mod_wsgi/server/mod_wsgi-py35.cpython-35m-x86_64-linux-gnu.so
 ```
+(If apache can't find this file, navigate to the directory and replace with your .so file)  
+  
 Create file sitedir.conf in /etc/httpd/conf.d/ and enter:  
 ```
 WSGISocketPrefix /var/run/wsgi
