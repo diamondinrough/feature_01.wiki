@@ -63,3 +63,6 @@ If you want to access the application from outside of CentOS Desktop, the easies
 * To set a session, go to the landing page and add /setpersonid/(session id number to be set). For example, if you were using a local host and wanted to set a person id of 12, the URL would be http://localhost/appuser/setpersonid/12.
 * To verify a session has been set, check /getpersonid and the current session will be shown. In the relation to the example above, the URL would be http://localhost/appuser/getpersonid.
 * Close the browser to reset the session.
+
+# Setting up Apache and mod_wsgi
+* asdf
