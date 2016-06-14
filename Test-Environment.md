@@ -131,5 +131,5 @@ You must make the path to your django project executable.
 For example, I had my project in /root/ which had permissions rwxr-x---, so I had to do:  
 ```
 cd /
-chmod 751 root
+chmod o+x root
 ```
