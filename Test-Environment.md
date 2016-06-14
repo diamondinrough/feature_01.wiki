@@ -65,7 +65,7 @@ If you want to access the application from outside of CentOS Desktop, the easies
 * To verify a session has been set, check /getpersonid and the current session will be shown. In the relation to the example above, the URL would be http://localhost/appuser/getpersonid.
 * Close the browser to reset the session.
 
-# Setting up Apache and mod_wsgi  
+# Setting up Apache and mod_wsgi (optional)  
 Do:  
 ```
 yum install httpd
