@@ -64,5 +64,54 @@ If you want to access the application from outside of CentOS Desktop, the easies
 * To verify a session has been set, check /getpersonid and the current session will be shown. In the relation to the example above, the URL would be http://localhost/appuser/getpersonid.
 * Close the browser to reset the session.
 
-# Setting up Apache and mod_wsgi
-* asdf
+# Setting up Apache and mod_wsgi  
+Do:  
+yum install httpd  
+  
+Enter your virtual environment and do:  
+pip install mod_wsgi  
+    
+Create file wsgi.conf in /etc/httpd/conf.d/ and enter:  
+LoadModule wsgi_module /root/dir/direnv/lib/python3.5/site-packages/mod_wsgi/server/mod_wsgi-py35.cpython-35m-x86_64-linux-gnu.so  
+  
+Create file sitedir.conf in /etc/httpd/conf.d/ and enter:  
+WSGISocketPrefix /var/run/wsgi
+WSGIPythonPath /root/dir/sitedir:/root/dir/direnv/lib/python3.5/site-packages
+
+<VirtualHost *:80>
+    WSGIDaemonProcess sitedir python-path=/root/dir/sitedir:/root/dir/direnv/lib/python3.5/site-packages
+    WSGIProcessGroup sitedir
+    WSGIScriptAlias / /root/dir/sitedir/sitedir/wsgi.py
+
+
+    <Directory /root/dir/sitedir/sitedir/>
+        <Files wsgi.py>
+            Order deny,allow
+            Allow from all
+        </Files>
+    </Directory>
+
+    Alias /static/ /root/dir/sitedir/static/
+    <Directory /root/dir/sitedir/static/>
+        Order deny,allow
+        Allow from all
+    </Directory>
+</VirtualHost>
+  
+Open settings.py in the django project and add this at the bottom:  
+STATIC_ROOT = os.path.join(BASE_DIR, STATIC_URL.strip('/'))  
+  
+In your virtual environment, navigate to manage.py and run:  
+python manage.py collectstatic  
+(when prompted, enter yes)  
+  
+Open the file /etc/sysconfig/selinux  
+Change SELINUX to disabled  
+  
+Restart your VM  
+  
+Do:  
+service mysqld start  
+service httpd start  
+  
+Test to see if it works by going to localhost/appuser in a browser
