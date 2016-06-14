@@ -50,11 +50,12 @@ port = 3306
 ```
 
 Then do:
-  
+```
 cd /opt/dir  
 source direnv/bin/activate  
 cd sitedir  
 python manage.py runserver 0.0.0.0:80  
+```
 **Wechat integration does not like port other than 80**  
 Launch browser from CentOS Dekstop then type http://localhost:80/appuser  
 If you want to access the application from outside of CentOS Desktop, the easiest way is to have CentOS configured with Bridge Adapter, then change CentOS firewall rule to enable HTTP, then you can access the GUI by typing the http://<VM's IP>:80/appuser  
