@@ -131,7 +131,7 @@ service httpd start
 Test to see if it works by going to localhost/appuser in a browser  
   
 **If you get a 403 forbidden error:**  
-The entire path to your django project and the project itself must have execute permissions for others class.  
+The entire path to your django project must have execute permissions for others class.  
 For example, I had my project in /root/ which had permissions rwxr-x---, so I had to do:  
 ```
 cd /
