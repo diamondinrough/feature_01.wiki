@@ -68,7 +68,7 @@ If you want to access the application from outside of CentOS Desktop, the easies
 # Setting up Apache and mod_wsgi (optional)  
 Do:  
 ```
-yum install httpd
+yum install httpd httpd-devel httpd-tools
 ```
 Enter your virtual environment and do:  
 ```
@@ -86,25 +86,27 @@ WSGISocketPrefix /var/run/wsgi
 WSGIPythonPath /root/dir/sitedir:/root/dir/direnv/lib/python3.5/site-packages
 
 <VirtualHost *:80>
-    WSGIDaemonProcess sitedir python-path=/root/dir/sitedir:/root/dir/direnv/lib/python3.5/site-packages
+    WSGIDaemonProcess sitedir python-path=PROJECT_PATH:VIRTUAL_ENV_PATH/lib/python3.5/site-packages
     WSGIProcessGroup sitedir
-    WSGIScriptAlias / /root/dir/sitedir/sitedir/wsgi.py
+    WSGIScriptAlias / PROJECT_PATH/sitedir/wsgi.py
 
 
-    <Directory /root/dir/sitedir/sitedir/>
+    <Directory PROJECT_PATH/sitedir/>
         <Files wsgi.py>
             Order deny,allow
             Allow from all
         </Files>
     </Directory>
 
-    Alias /static/ /root/dir/sitedir/static/
-    <Directory /root/dir/sitedir/static/>
+    Alias /static/ PROJECT_PATH/static/
+    <Directory PROJECT_PATH/static/>
         Order deny,allow
         Allow from all
     </Directory>
 </VirtualHost>
-```
+```  
+Replace PROJECT_PATH with the path to your django project and VIRTUAL_ENV_PATH with the path to your virtual environment.  
+  
 Open settings.py in the django project and add this at the bottom:  
 ```
 STATIC_ROOT = os.path.join(BASE_DIR, STATIC_URL.strip('/'))
