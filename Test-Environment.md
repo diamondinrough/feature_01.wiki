@@ -83,7 +83,7 @@ LoadModule wsgi_module /root/dir/direnv/lib/python3.5/site-packages/mod_wsgi/ser
 Create file sitedir.conf in /etc/httpd/conf.d/ and enter:  
 ```
 WSGISocketPrefix /var/run/wsgi
-WSGIPythonPath /root/dir/sitedir:/root/dir/direnv/lib/python3.5/site-packages
+WSGIPythonPath PROJECT_PATH:VIRTUAL_ENV_PATH/lib/python3.5/site-packages
 
 <VirtualHost *:80>
     WSGIDaemonProcess sitedir python-path=PROJECT_PATH:VIRTUAL_ENV_PATH/lib/python3.5/site-packages
