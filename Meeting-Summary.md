@@ -1,3 +1,25 @@
+# 6/10/2016, Weekly Meeting
+* Status update
+* Group troubleshoot for profile page
+* Settings button assigned to Bryan
+* Milestone 8 created
+* Warren assigned profile link footer
+
+# 6/3/2016, Weekly Meeting
+* Warren, Bryan, Chris, Yucheng status update
+* Chris demo production server
+* Warren given Complete personal information: GUI + Join Team Request: GUI
+* Join Task Request and Team Detail Page Link moved out of Milestone 7
+
+# 5/27/2016, Weekly Meeting
+* Bryan and Warren status update  
+* Display tasks, personal profile page and personal profile page back end  
+* Fine tune profile settings, team detail page link to profile page assigned to Warren  
+* Review database schema assigned to Michelle
+* Research Apache integration with Django assigned to Chris  
+* Review and approve join team request, complete personal information backend assigned to Bryan
+* Complete personal information GUI assigned to Yucheng
+
 # 5/20/2016, Weekly meeting
 * Git training  
 * Role assignment  
@@ -195,17 +217,4 @@ Remaining tasks:
 * Database Schema (Michelle) 
 * Github training (Jason)
 
-# 5/27/2016, Weekly Meeting
-* Bryan and Warren status update  
-* Display tasks, personal profile page and personal profile page back end  
-* Fine tune profile settings, team detail page link to profile page assigned to Warren  
-* Review database schema assigned to Michelle
-* Research Apache integration with Django assigned to Chris  
-* Review and approve join team request, complete personal information backend assigned to Bryan
-* Complete personal information GUI assigned to Yucheng
 
-# 6/3/2016, Weekly Meeting
-* Warren, Bryan, Chris, Yucheng status update
-* Chris demo production server
-* Warren given Complete personal information: GUI + Join Team Request: GUI
-* Join Task Request and Team Detail Page Link moved out of Milestone 7
